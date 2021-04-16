@@ -1,5 +1,5 @@
 # Sus
- ## Matt Olson, Hunter Bauer, Dylan Espie, Reda Mounir
+## Matt Olson, Hunter Bauer, Dylan Espie, Reda Mounir
 
 ### Abstract
 Streaming has become the main source of entertainment. People must subscribe to multiple streaming services to get the content that they are after. It can be difficult to keep track of their subscriptions and how much they are spending, Sus helps people do just that. Our goal is to reach fellow pears and middle age app users. Unlike other subscription tracking services such as “Bobby” and “Subscription – Manage you regular expenses”, Sus gives you visual representation of your spending as well as updates you when you need to cancel subscriptions before you get charged again. 
