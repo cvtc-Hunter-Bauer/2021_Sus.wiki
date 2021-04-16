@@ -1,4 +1,4 @@
-#Sus Team Contract
+# Sus Team Contract
 
 1. I would like to meet Tuesday 9-11 and at the end of the week Thursday or Friday evening.
 
