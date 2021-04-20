@@ -18,4 +18,4 @@
 
 1. Participation issues should also be brought up in our meetings. 
 
-DE, HB, MO
+DE, HB, MO, RM
