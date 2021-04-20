@@ -17,3 +17,5 @@
 1. Communication issues should be brought up in our meetings.
 
 1. Participation issues should also be brought up in our meetings. 
+
+DE, 
