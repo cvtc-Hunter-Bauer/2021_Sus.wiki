@@ -22,3 +22,5 @@ Should time permit, additional goals for the first version include:
 Our concerns around this app are about usability. We want to make sure people understand how to use this app. As if they cannot quickly figure it out, users would uninstall the app and leave a bad review. To overcome this, we plan on creating a quick demo walkthrough that prompts the user on the first opening of the app. This will help make sure that there is away for users to easily learn how to use the app.
 Another potential pitfall is users forgetting to use the app. To counter this we feel that the notification reminders regarding payment dates will help remind users to go back to the app when they either change the status of a subscription or add a new one. 
 Also, no one on our team has deployed an App on the play store. Doing this for the first time could bring up some problems. Are team will have to take some time to make sure we have the correct steps for this. 
+
+DE, 
