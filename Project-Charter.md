@@ -23,4 +23,4 @@ Our concerns around this app are about usability. We want to make sure people un
 Another potential pitfall is users forgetting to use the app. To counter this we feel that the notification reminders regarding payment dates will help remind users to go back to the app when they either change the status of a subscription or add a new one. 
 Also, no one on our team has deployed an App on the play store. Doing this for the first time could bring up some problems. Are team will have to take some time to make sure we have the correct steps for this. 
 
-DE, HB, MO
+DE, HB, MO, RM
