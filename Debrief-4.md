@@ -1,13 +1,15 @@
 # Items Done Well
-Hunter and Dylan handed in group course work in a timely manner.
-Matt added the starting APK file too GitHub for everyone to have access.
-Came up with good ideas to make the product user friendly and
-Items to Improve On
-We need to attend and set up meetings more efficiently.
-The group should get started on the project and add more to the Pivotal Tracker.
-The group could improve on dividing up work among everyone and distribute points more accurately.
-Focus for next Iteration
-Next Iteration the group is going to focus on getting the layout of the app started as well as the website up that will advertise and explain the application. The group added stories like adding a new subscription to the list, building a basic layout and adding to the website. We also added more stories for future iterations.
+Some nice features were added to the application.
+You can sort by date, price and name.
+Now in upcoming payments it will only show payments that are three or less days away.
 
-Obstacles
-We are not having too many obstacles at the moment but we are having trouble getting meetings going. It seems like people are doing the work, but the communication is not quite there.
+# Items to Improve On
+Looking for bugs on a few items
+Updating the website to match the application.
+Put finishing touchups on the application.
+
+# Focus for next Iteration
+Next Iteration the group is going to wrap up the application by touching up some spacing and fixing bugs for the final release.
+
+# Obstacles
+We decided not to move anything around because we feel like there are features that make each activity useful. By doing this we did not deliver enough points.
